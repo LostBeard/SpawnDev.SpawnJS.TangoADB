@@ -2,6 +2,12 @@
 
 All notable changes to **SpawnDev.SpawnJS.TangoADB** are documented here.
 
+## 1.0.2 - 2026-11-26 - SpawnDev.SpawnJS 3.0.12
+
+- Depends on SpawnDev.SpawnJS 3.0.12 (was 3.0.5). No code change.
+- SpawnDev.SpawnJS 3.0.6 to 3.0.12: `SpawnJSRuntime.AppBaseUri` works under Node, browser apps get no CA1416 warnings for calling
+  SpawnJS, and the fixes between (see SpawnDev.SpawnJS's changelog).
+
 ## 1.0.1 - 2026-10-27
 
 - **Depends on SpawnDev.SpawnJS 3.0.5** (was 3.0.0). 3.0.5 fixes `JSTape` allocating memory quadratic in the size of a
